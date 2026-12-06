@@ -1,0 +1,2 @@
+# config.json is signed over its exact bytes: git must never touch line endings.
+lostroute/* -text
