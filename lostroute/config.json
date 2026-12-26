@@ -1,8 +1,20 @@
 {
-  "version": 6,
+  "version": 7,
   "validUntil": "2027-06-30T00:00:00Z",
   "apiBaseUrl": "https://5.222.78.255",
-  "minVersionCode": 275,
+  "minVersionCode": 283,
   "analyticsEnabled": true,
-  "testPeriod": false
+  "testPeriod": false,
+  "whatsNew": {
+    "ru": [
+      "Новая земля Эстравия: три города, новые товары и встречи",
+      "Лавка нарядов в Велине",
+      "Игра теперь и на португальском"
+    ],
+    "en": [
+      "Now in Portuguese! Agora em português!",
+      "A new land, Estravia: three towns, new goods and encounters",
+      "An outfit shop in Velin"
+    ]
+  }
 }
