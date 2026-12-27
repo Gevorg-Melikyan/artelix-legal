@@ -1,20 +1,20 @@
 {
-  "version": 7,
+  "version": 8,
   "validUntil": "2027-06-30T00:00:00Z",
   "apiBaseUrl": "https://5.222.78.255",
-  "minVersionCode": 283,
+  "minVersionCode": 286,
   "analyticsEnabled": true,
   "testPeriod": false,
   "whatsNew": {
     "ru": [
-      "Новая земля Эстравия: три города, новые товары и встречи",
-      "Лавка нарядов в Велине",
-      "Игра теперь и на португальском"
+      "Подарок дня виден сразу в городе",
+      "Пригласи друга: 200 золота тебе, 100 ему",
+      "Ещё 500 золота, когда друг дойдёт до 5-го уровня"
     ],
     "en": [
-      "Now in Portuguese! Agora em português!",
-      "A new land, Estravia: three towns, new goods and encounters",
-      "An outfit shop in Velin"
+      "Your daily gift now waits at the top of the town",
+      "Invite a friend: 200 gold for you, 100 for them",
+      "500 more gold when your friend reaches level 5"
     ]
   }
 }
