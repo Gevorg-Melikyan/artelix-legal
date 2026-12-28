@@ -1,20 +1,20 @@
 {
-  "version": 8,
+  "version": 9,
   "validUntil": "2027-06-30T00:00:00Z",
   "apiBaseUrl": "https://5.222.78.255",
-  "minVersionCode": 286,
+  "minVersionCode": 292,
   "analyticsEnabled": true,
   "testPeriod": false,
   "whatsNew": {
     "ru": [
-      "Подарок дня виден сразу в городе",
-      "Пригласи друга: 200 золота тебе, 100 ему",
-      "Ещё 500 золота, когда друг дойдёт до 5-го уровня"
+      "Новые языки: испанский, немецкий, французский и итальянский",
+      "К мастеру в Камене теперь ведёт цель сверху: нажми на неё",
+      "Задания на вещи, которые уже есть, засчитываются сразу"
     ],
     "en": [
-      "Your daily gift now waits at the top of the town",
-      "Invite a friend: 200 gold for you, 100 for them",
-      "500 more gold when your friend reaches level 5"
+      "New languages: Spanish, German, French and Italian",
+      "The goal at the top now leads to the master in Kamen: tap it",
+      "Tasks for things you already own now count at once"
     ]
   }
 }
