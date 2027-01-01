@@ -1,20 +1,21 @@
 {
-  "version": 9,
+  "version": 10,
   "validUntil": "2027-06-30T00:00:00Z",
   "apiBaseUrl": "https://5.222.78.255",
   "minVersionCode": 292,
   "analyticsEnabled": true,
   "testPeriod": false,
+  "ads": { "strength": true, "gift": true, "strengthPerDay": 3 },
   "whatsNew": {
     "ru": [
-      "Новые языки: испанский, немецкий, французский и итальянский",
-      "К мастеру в Камене теперь ведёт цель сверху: нажми на неё",
-      "Задания на вещи, которые уже есть, засчитываются сразу"
+      "Возьми вожжи сам: объезжай ямы и отгоняй разбойников яблоками",
+      "Выполняй поручения бегом по улицам и крышам",
+      "За рекламу можно получить силы или добавку к подарку. Только по желанию"
     ],
     "en": [
-      "New languages: Spanish, German, French and Italian",
-      "The goal at the top now leads to the master in Kamen: tap it",
-      "Tasks for things you already own now count at once"
+      "Take the reins yourself: dodge potholes and chase robbers off with apples",
+      "Run errands through the streets and over the roofs",
+      "Watch an ad for strength or a bit extra on your gift. Always your choice"
     ]
   }
 }
