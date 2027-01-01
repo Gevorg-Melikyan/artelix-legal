@@ -1,21 +1,19 @@
 {
-  "version": 10,
+  "version": 11,
   "validUntil": "2027-06-30T00:00:00Z",
   "apiBaseUrl": "https://5.222.78.255",
   "minVersionCode": 292,
   "analyticsEnabled": true,
   "testPeriod": false,
-  "ads": { "strength": true, "gift": true, "strengthPerDay": 3 },
+  "ads": { "strength": false, "gift": false, "strengthPerDay": 3 },
   "whatsNew": {
     "ru": [
       "Возьми вожжи сам: объезжай ямы и отгоняй разбойников яблоками",
-      "Выполняй поручения бегом по улицам и крышам",
-      "За рекламу можно получить силы или добавку к подарку. Только по желанию"
+      "Выполняй поручения бегом по улицам и крышам"
     ],
     "en": [
       "Take the reins yourself: dodge potholes and chase robbers off with apples",
-      "Run errands through the streets and over the roofs",
-      "Watch an ad for strength or a bit extra on your gift. Always your choice"
+      "Run errands through the streets and over the roofs"
     ]
   }
 }
