@@ -1,11 +1,12 @@
 {
-  "version": 11,
+  "version": 12,
   "validUntil": "2027-06-30T00:00:00Z",
   "apiBaseUrl": "https://5.222.78.255",
   "minVersionCode": 292,
   "analyticsEnabled": true,
   "testPeriod": false,
   "ads": { "strength": false, "gift": false, "strengthPerDay": 3 },
+  "rewardedAds": { "minVersionCode": 307, "strength": true, "gift": true, "strengthPerDay": 3 },
   "whatsNew": {
     "ru": [
       "Возьми вожжи сам: объезжай ямы и отгоняй разбойников яблоками",
